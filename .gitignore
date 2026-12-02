@@ -1,0 +1,17 @@
+# Runtime databases and logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+crashdumps/
+
+# Local server config and credentials
+mtaserver.conf
+serverpassword.txt
+*.env
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
