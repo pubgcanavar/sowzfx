@@ -1,42 +1,51 @@
 # SOWZ ROLEPLAY — SOWZ CITY
 
-Azerbaijan-inspired, small-community Life Roleplay project for Multi Theft Auto: San Andreas (MTA:SA).
+Azerbaijan-inspired Life Roleplay project for Multi Theft Auto: San Andreas (MTA:SA).
 
-> **Project status:** development starter, not a finished GTA V/FiveM-style server. The current resource is an early playable foundation. It has not yet been verified on a live MTA server.
+> **Project status:** development starter, not a finished GTA V/FiveM server. The current resource is an early playable foundation and has not yet been verified on a live MTA server.
 
-## What is in this repository
+## Download
 
-- MTA resource source: account registration/login, character creation, RP chat, basic jobs, money/bank, vehicle catalogue and garage foundation, homes, shop/inventory, service NPCs, GPS/HUD and admin announcements.
-- A starter Los Santos service map and a SOWZ CITY district/road concept.
-- Turkish install instructions and a vehicle-asset sourcing/permission checklist.
-- A dependency guide for adding custom models safely.
+- **MTA resource ZIP:** [SOWZ-ROLEPLAY-v0.2.0-resource.zip](downloads/SOWZ-ROLEPLAY-v0.2.0-resource.zip)
+- **Windows one-run installer:** [Install-SOWZ.bat](tools/Install-SOWZ.bat) (uses [Install-SOWZ.ps1](tools/Install-SOWZ.ps1))
+- **Full Turkish install guide:** [docs/INSTALL_TR.md](docs/INSTALL_TR.md)
+- **Feature status:** [docs/FEATURE_STATUS.md](docs/FEATURE_STATUS.md)
+- **Development roadmap:** [docs/ROADMAP.md](docs/ROADMAP.md)
+- **Asset source and license register:** [docs/ASSET_SOURCES.md](docs/ASSET_SOURCES.md)
+- **SOWZ CITY road/district concept (SVG):** [design/SOWZ_CITY_ROAD_BLUEPRINT.svg](design/SOWZ_CITY_ROAD_BLUEPRINT.svg)
+
+## What is in the resource ZIP
+
+Account registration/login, basic character creation, RP chat, starter jobs/checkpoint routes, cash/bank, player payments, basic vehicle catalogue/ownership/garage, starter house ownership, shop/inventory, SMS and call-request notifications, service NPC peds/markers, GPS/HUD and basic administration commands.
 
 ## Quick install
 
-1. Install the current MTA:SA server using the official MTA distribution.
-2. Copy `resources/sowz_roleplay/` into `mods/deathmatch/resources/`.
-3. Start the server and run `refresh`, then `start sowz_roleplay`.
-4. Join the server and create an account and character.
-5. Check the server console and run `debugscript 3` during the first test.
+### Windows local server
+1. Install MTA:SA Dedicated Server.
+2. Download the resource ZIP above.
+3. Run [tools/Install-SOWZ.bat](tools/Install-SOWZ.bat) and enter the MTA Dedicated Server folder when asked. It backs up an existing `sowz_roleplay` resource before replacing it.
+4. In the MTA server console, run `refresh`, then `start sowz_roleplay`.
+5. Join locally and create an account and character.
 
-See [docs/INSTALL_TR.md](docs/INSTALL_TR.md).
+### Hosting panel
+Upload the resource ZIP or its extracted contents into `mods/deathmatch/resources/sowz_roleplay/` using the panel's file manager, then run `refresh` and `start sowz_roleplay`.
 
 ## Important asset note
 
-The repository does **not** contain third-party BMW F30, VAZ 2107, Khazar, clothing, or building model files. Those downloads belong to their respective authors; a public GitHub mirror is only appropriate when the author/license explicitly permits redistribution. See [docs/ASSET_SOURCES.md](docs/ASSET_SOURCES.md) for source pages and the model-file checklist.
+The repository does **not** contain third-party BMW F30, VAZ 2107, Khazar, clothing, or building model files. Those files remain the property of their authors. A public GitHub mirror is appropriate only if the author/license explicitly allows redistribution. See [docs/ASSET_SOURCES.md](docs/ASSET_SOURCES.md) for candidate download pages and the permissions checklist.
 
-The current vehicle catalogue uses temporary GTA:SA stand-in model IDs until correctly licensed PC/MTA DFF/TXD assets are installed. The current map uses the existing San Andreas world; the road blueprint is a design concept, not a finished custom 3D city.
+The current vehicle catalogue uses temporary GTA:SA stand-in model IDs until PC/MTA DFF/TXD assets are lawfully installed. The current in-game map uses the existing San Andreas world with service markers. The SVG road blueprint is a design concept, **not** a finished 3D city map.
 
-## Planned gameplay
+## Test status
 
-Character profiles, persistent progression, vehicles/garages, homes, jobs and delivery routes, taxi/bus/repair services, shops, social features, community events, custom vehicle integration, and an original Azerbaijan-inspired city layout.
+The source was inspected as files, but this environment does not include a live MTA runtime. Do not treat it as playtested production server software. See [docs/TEST_STATUS.md](docs/TEST_STATUS.md) and check server logs on first run.
 
 ## License
 
-Original SOWZ scripts and documentation in this repository are released under the MIT License. Third-party dependencies and game/mod assets keep their own licenses. See [LICENSE](LICENSE) and [docs/ASSET_SOURCES.md](docs/ASSET_SOURCES.md).
+Original SOWZ scripts and documentation are released under the MIT License. Third-party dependencies and game/mod assets keep their own licenses. See [LICENSE](LICENSE) and [docs/ASSET_SOURCES.md](docs/ASSET_SOURCES.md).
 
 ## External references
 
 - [MTA:SA official site](https://multitheftauto.com/)
 - [MTA map editor documentation](https://wiki.multitheftauto.com/wiki/Resource:Editor)
-- [Newmodels v6 Red (GPL-3.0, external dependency)](https://github.com/Fernando-A-Rocha/mta-add-models)
+- [Newmodels v6 Red (GPL-3.0; external dependency with MTA 1.6 Nightly requirement)](https://github.com/Fernando-A-Rocha/mta-add-models)
